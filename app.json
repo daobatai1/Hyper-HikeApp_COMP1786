@@ -1,0 +1,59 @@
+{
+    "expo": {
+        "name": "M-Hike",
+        "slug": "m-hike-rn",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "light",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#ffffff"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.mhike.rn",
+            "infoPlist": {
+                "NSCameraUsageDescription": "This app uses the camera to attach photos to hikes.",
+                "NSPhotoLibraryUsageDescription": "This app accesses your photo library to attach photos to hikes.",
+                "NSLocationWhenInUseUsageDescription": "This app uses your location to record GPS coordinates for hikes."
+            }
+        },
+        "android": {
+            "package": "com.mhike.rn",
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#ffffff"
+            },
+            "permissions": [
+                "ACCESS_FINE_LOCATION",
+                "ACCESS_COARSE_LOCATION",
+                "CAMERA",
+                "READ_EXTERNAL_STORAGE",
+                "WRITE_EXTERNAL_STORAGE"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            [
+                "expo-location",
+                {
+                    "locationAlwaysAndWhenInUsePermission": "Allow M-Hike to use your location to record GPS coordinates for hikes."
+                }
+            ],
+            [
+                "expo-image-picker",
+                {
+                    "photosPermission": "The app accesses your photos to attach them to hikes.",
+                    "cameraPermission": "The app accesses your camera to take photos for hikes."
+                }
+            ]
+        ]
+    }
+}
